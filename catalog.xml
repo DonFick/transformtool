@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <!-- Map the exact schema URL to a local file -->
+  <uri name="http://specifications.silverchair.com/xsd/1/27/SCJATS-journalpublishing.xsd"
+       uri="file:///Users/dfick/dev/pinetec-scjats-html/transformtool/dtds/SilverchairSpecifications1_46_mathml2/SCJATS-journalpublishing.xsd" />
+</catalog>
